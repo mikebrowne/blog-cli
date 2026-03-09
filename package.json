@@ -1,0 +1,38 @@
+{
+  "name": "blog-cli",
+  "version": "0.1.0",
+  "description": "Supabase blog management CLI for OpenClaw agent workflows",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "blog-cli": "./dist/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --platform node --target node18 --clean --sourcemap",
+    "dev": "tsx src/index.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "supabase",
+    "blog",
+    "cli",
+    "automation"
+  ],
+  "dependencies": {
+    "@supabase/supabase-js": "^2.57.4",
+    "commander": "^14.0.1",
+    "csv-parse": "^6.1.0",
+    "dotenv": "^17.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "tsup": "^8.5.0",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  }
+}
